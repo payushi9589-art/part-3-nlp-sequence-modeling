@@ -1,0 +1,17 @@
+--- NLP Sample Predictions ---
+
+Original Text: i am checking if there is any scheduled maintenance today.
+Actual Answer: neutral | Robot's Guess: neutral
+--------------------------------------------------
+Original Text: the app experience is smooth and reliable. i appreciate the quick response.
+Actual Answer: positive | Robot's Guess: positive
+--------------------------------------------------
+Original Text: can you confirm whether my ticket has been assigned?
+Actual Answer: neutral | Robot's Guess: neutral
+--------------------------------------------------
+Original Text: i have raised multiple tickets but nobody has fixed the problem. my ticket number is 88027.
+Actual Answer: negative | Robot's Guess: negative
+--------------------------------------------------
+Original Text: billing is incorrect and i was charged twice this month.
+Actual Answer: negative | Robot's Guess: negative
+--------------------------------------------------
